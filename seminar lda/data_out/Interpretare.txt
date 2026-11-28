@@ -1,0 +1,1 @@
+Acuratete pe test: 0.831. Dintre predictori, 'degree_spondylolisthesis' pare cel mai discriminativ în modelul LDA, deoarece are suma absolută cea mai mare a coeficienților LD normalizați și separările vizuale pe graficele claselor sunt consistente.
